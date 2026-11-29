@@ -57,7 +57,7 @@ editorshub_aura/
    - Render will use `render.yaml` to build and start the bot.
    - Add all environment variables in Render dashboard.
 
-## Usage
+## Usage of Bot
 - Start the bot with `/start` in Telegram.
 - Admins use `/dashboard` for management.
 - Editors use `/register` and `/appliedjobs`.
